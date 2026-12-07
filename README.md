@@ -6,7 +6,7 @@ An end-to-end Business Intelligence project built in **Microsoft Power BI Deskto
 
 ## 📊 Dashboard Preview
 
-![Unfiltered Executive Overview](screenshots/03_unfiltered_dashboard.png)
+![Unfiltered Executive Overview](03_unfiltered_dashboard.png)
 
 ---
 
@@ -28,7 +28,7 @@ To eliminate flat-table redundancy and support multi-grain analysis, the warehou
   * `Dim_Branch` — Normalized geographic hierarchy (`BranchCode`, `BranchName`, `BranchCity`, `BranchProvince`, `BranchRegion`).
   * `DimTransactionProfile` *(Junk Dimension)* — Consolidated channels (`Branch`, `Web`, `Mobile App`, `ATM`, `Automated`, `POS`), transaction statuses, and flags.
 
-![Data Model View](screenshots/01_data_model_view.png)
+![Data Model View]((01_data_model_view.png)
 
 ---
 
